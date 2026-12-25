@@ -16,6 +16,6 @@ Death Star Turbo Laser Cannon,
 A-Wing
 
 
-Pokemon collection started with sets 72156 and 72164.
+Pokemon collection started with sets 72156 and 72164. Gotta catch 'em all!
 
 Thanks to https://github.com/marcinruszkiewicz for the Fuel Cargo tag.
