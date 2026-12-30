@@ -1,5 +1,5 @@
-Made for use with Flipper Zero but should work with other writers when put onto any appropriate tag with 80 blocks of storage.
-Tested and working written to ISO15693 Slix2 tags. Can be fit perfectly on a 3x3 round tile or inside a minifig cape.
+Made for use with Flipper Zero but should work with other writers when put onto any appropriate tag with 66 blocks of storage. 
+Tested and working written to ISO15693 SLIX2 tags with 80 blocks. Can be fit perfectly on a 3x3 round tile or inside a minifig cape.
 
 zip of all known star wars tags available as well as individual .txt files of my collection.
 
@@ -15,7 +15,7 @@ Throne Chair,
 Death Star Turbo Laser Cannon,
 A-Wing
 
-
-Pokemon collection started with sets 72156 and 72164. Gotta catch 'em all!
-
 Thanks to https://github.com/marcinruszkiewicz for the Fuel Cargo tag.
+
+Pokemon collection now included. Many more to collect. Gotta catch 'em all!
+
